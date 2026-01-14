@@ -1,0 +1,52 @@
+<!--
+  ~ Copyright 2025 Christian Eppler
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources>
+    <string name="app_name">Sourdough32</string>
+    <string name="title_activity_about">AboutActivity</string>
+    <string name="status">Status:</string>
+    <string name="enable">Enable</string>
+    <string name="ble_enable">Please enable bluetooth</string>
+    <string name="gps_enable">Please enable gps\nNeeded for bluetooth device scan</string>
+    <string name="info">Information</string>
+    <string name="about">About</string>
+    <string name="connection_status">Connection status</string>
+
+    <string name="project">Project: Sourdough32</string>
+    <string name="version">Version: 0.1</string>
+    <string name="name">Author: Christian Eppler</string>
+    <string name="email">Email: all@silentchris.de</string>
+    <string name="web">Web: https://github.com/epplerc/Sourdough32</string>
+    <string name="message">You have found bugs or any suggestion write me a E-Mail</string>
+    <string name="osn"><u>Open Source Notices</u></string>
+    <string name="licence">
+Copyright 2025 Christian Eppler\n\n\n\nLicensed under the Apache License, Version 2.0 (the "License");\n\nyou may not use this file except in compliance with the License.\n\nYou may obtain a copy of the License at\n\n\n\n    <a href='http://www.apache.org/licenses/LICENSE-2.0'>http://www.apache.org/licenses/LICENSE-2.0</a>\n\n\n\nUnless required by applicable law or agreed to in writing, software\n\ndistributed under the License is distributed on an "AS IS" BASIS,\n\nWITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n\nSee the License for the specific language governing permissions and\n\nlimitations under the License.
+    </string>
+    <string name="title_activity_enable_ble">EnableBleActivity</string>
+    <string name="unknown">unknown</string>
+    <string name="title_activity_enable_gps">EnableGpsActivity</string>
+    <string name="missing_permission">Not all needed permissions are granted!</string>
+    <string name="actual_temperature">Actual Temperature</string>
+    <string name="target_temperature">Target Temperature</string>
+    <string name="plus">+</string>
+    <string name="minus">-</string>
+    <string name="temperature_unit">°C</string>
+    <string name="target_limit_line">Target</string>
+    <string name="temperature_history_label">Temperature</string>
+    <string name="minutes_unit">m</string>
+    <string name="temperature_format">%s°C</string>
+    <string name="device_name">sourdough</string>
+</resources>
